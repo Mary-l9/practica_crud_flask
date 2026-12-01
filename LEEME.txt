@@ -1,0 +1,54 @@
+# SISTEMA CRUD ACADEMICO
+
+## Descripción
+Aplicación web desarrollada con Python, Flask y MySQL para administrar carreras y estudiantes.
+
+## Tecnologías utilizadas
+- Python
+- Flask
+- MySQL
+- XAMPP
+- HTML
+- Bootstrap 5
+
+## Base de datos
+Nombre: academico
+
+Tablas:
+- carreras
+- estudiantes
+
+## Funcionalidades
+- Registrar, consultar, editar y eliminar carreras.
+- Registrar, consultar, editar y eliminar estudiantes.
+- Buscar estudiantes por apellido o correo.
+- Filtrar estudiantes por carrera.
+- Mostrar estudiantes por páginas.
+- Ver el detalle de cada carrera.
+- Validar campos y correos electrónicos.
+- Evitar eliminar carreras que tengan estudiantes inscritos.
+
+## Instalación y ejecución
+
+1. Instalar Python y XAMPP.
+2. Iniciar Apache y MySQL desde XAMPP.
+3. Importar el archivo SQL de la base de datos academico desde phpMyAdmin.
+4. Abrir la terminal en la carpeta del proyecto.
+5. Activar el entorno virtual:
+
+   .\venv\Scripts\Activate.ps1
+
+6. Instalar las dependencias:
+
+   pip install -r requirements.txt
+
+7. Ejecutar la aplicación:
+
+   py .\App.py
+
+8. Abrir el navegador en:
+
+   http://127.0.0.1:5000
+
+## Autor
+Proyecto académico CRUD de carreras y estudiantes.
